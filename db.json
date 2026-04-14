@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "name": "wad",
+      "price": "",
+      "desc": "dawda",
+      "id": "lI-OL0HKbtM"
+    },
+    {
+      "name": "ASK",
+      "price": "1234",
+      "desc": "1wdaddwd",
+      "id": "UtSudNz1sQU"
+    },
+    {
+      "name": "pubg akk",
+      "price": "1200$",
+      "desc": "mashka",
+      "id": "qRYuDIGPpFA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
